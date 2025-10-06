@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MASTER COOKIE - Recetas Fáciles de Postres</title>
+    <!-- Carga de Tailwind CSS para un diseño moderno y responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Aplicación de la fuente Inter y un fondo suave */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Fondo gris muy claro */
+            scroll-behavior: smooth;
+        }
+        /* Estilos personalizados para un efecto dinámico en los botones/enlaces */
+        .btn-primary {
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 15px -3px rgba(139, 92, 246, 0.5), 0 4px 6px -2px rgba(139, 92, 246, 0.5); /* Sombra morada */
+        }
+        /* Estilo para las tarjetas de recetas */
+        .recipe-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .recipe-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Sección de Encabezado (Inicio y Navegación) -->
+    <header class="bg-violet-700 shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Nombre de la Página -->
+                <div class="text-3xl font-extrabold tracking-wider text-white">
+                    MASTER <span class="text-pink-300">COOKIE</span>
+                </div>
+                <!-- Menú de Navegación -->
+                <nav class="space-x-4">
+                    <a href="#inicio" class="text-white hover:text-pink-300 font-medium btn-primary p-2 rounded-lg">Inicio</a>
+                    <a href="#recetas" class="text-white hover:text-pink-300 font-medium btn-primary p-2 rounded-lg">Recetas</a>
+                    <a href="#contacto" class="text-white hover:text-pink-300 font-medium btn-primary p-2 rounded-lg">Contacto</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-12" id="inicio">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Banner de Bienvenida -->
+            <section class="text-center bg-violet-100 p-10 rounded-3xl shadow-xl mb-16 border-4 border-violet-300">
+                <h2 class="text-5xl font-bold text-violet-800 mb-4">
+                    ¡Hornea la Felicidad!
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Bienvenido a MASTER COOKIE, tu rincón dulce para encontrar las recetas de postres más fáciles, rápidas y deliciosas. ¡Solo necesitas unos pocos ingredientes para empezar!
+                </p>
+            </section>
+
+            <!-- 2. Contenido Principal - Sección de Recetas -->
+            <section id="recetas" class="mb-16">
+                <h2 class="text-4xl font-extrabold text-gray-900 text-center mb-10 border-b-4 border-violet-500 pb-3 inline-block mx-auto">
+                    Nuestras 5 Recetas Favoritas
+                </h2>
+
+                <!-- Contenedor de las Tarjetas de Recetas (Grid Responsivo) -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Receta 1: Mousse de Chocolate Express (Pastel Morado) -->
+                    <div class="bg-white recipe-card rounded-xl overflow-hidden shadow-2xl">
+                        <!-- Espacio de ingredientes clave (Fondo Malva Pastel - Violet-200) -->
+                        <div class="w-full h-48 bg-violet-200 flex flex-col items-center justify-center p-6">
+                             <p class="text-lg font-bold text-violet-700 mb-3 uppercase tracking-wider">Ingredientes Clave</p>
+                            <ul class="text-violet-900 text-lg font-semibold list-disc list-inside px-6 text-left w-full">
+                                <li class="text-violet-700">Crema de leche</li>
+                                <li class="text-violet-700">Chocolate negro</li>
+                                <li class="text-violet-700">Azúcar (opcional)</li>
+                            </ul>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-violet-700 mb-3">1. Mousse de Chocolate Express</h3>
+                            <p class="text-gray-600 mb-4 text-sm">
+                                Una receta increíblemente fácil con solo dos o tres ingredientes. Ideal cuando tienes poco tiempo pero mucha necesidad de algo dulce y chocolatoso.
+                            </p>
+                            <!-- VIDEO DE YOUTUBE: MlfBJ12XCgI -->
+                            <div class="w-full aspect-video rounded-lg overflow-hidden mb-4 bg-gray-100 border border-gray-300">
+                                <iframe width="100%" height="100%" src="https://www.youtube.com/embed/MlfBJ12XCgI" title="Video de Receta - Mousse de Chocolate Express" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+                            <a href="#" class="inline-block px-4 py-2 bg-violet-600 text-white font-semibold rounded-full hover:bg-violet-800 transition duration-300">Ver Detalles</a>
+                        </div>
+                    </div>
+
+                    <!-- Receta 2: Galletas de Mantequilla de 3 Ingredientes (Pastel Amarillo) -->
+                    <div class="bg-white recipe-card rounded-xl overflow-hidden shadow-2xl">
+                        <!-- Espacio de ingredientes clave (Fondo Amarillo Vainilla - Amber-100) -->
+                        <div class="w-full h-48 bg-yellow-100 flex flex-col items-center justify-center p-6">
+                            <p class="text-lg font-bold text-violet-700 mb-3 uppercase tracking-wider">Ingredientes Clave</p>
+                            <ul class="text-gray-900 text-lg font-semibold list-disc list-inside px-6 text-left w-full">
+                                <li class="text-violet-600">Mantequilla sin sal</li>
+                                <li class="text-violet-600">Azúcar glas (o común)</li>
+                                <li class="text-violet-600">Harina de trigo</li>
+                            </ul>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-violet-700 mb-3">2. Galletas de Mantequilla</h3>
+                            <p class="text-gray-600 mb-4 text-sm">
+                                Clásicas, crujientes y perfectas. Solo necesitas mantequilla, azúcar y harina. Son ideales para decorar o simplemente disfrutar con un café.
+                            </p>
+                            <!-- VIDEO DE YOUTUBE: grEwb7Z_SiQ -->
+                            <div class="w-full aspect-video rounded-lg overflow-hidden mb-4 bg-gray-100 border border-gray-300">
+                                <iframe width="100%" height="100%" src="https://www.youtube.com/embed/grEwb7Z_SiQ" title="Video de Receta - Galletas de Mantequilla" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+                            <a href="#" class="inline-block px-4 py-2 bg-violet-600 text-white font-semibold rounded-full hover:bg-violet-800 transition duration-300">Ver Detalles</a>
+                        </div>
+                    </div>
+
+                    <!-- Receta 3: Trufas de Coco sin Horno (Pastel Verde) -->
+                    <div class="bg-white recipe-card rounded-xl overflow-hidden shadow-2xl">
+                        <!-- Espacio de ingredientes clave (Fondo Menta Pastel - Emerald-100) -->
+                        <div class="w-full h-48 bg-emerald-100 flex flex-col items-center justify-center p-6">
+                            <p class="text-lg font-bold text-violet-700 mb-3 uppercase tracking-wider">Ingredientes Clave</p>
+                            <ul class="text-violet-700 text-lg font-semibold list-disc list-inside px-6 text-left w-full">
+                                <li>Coco rallado</li>
+                                <li>Leche condensada</li>
+                                <li>Mantequilla (un poco)</li>
+                            </ul>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-violet-700 mb-3">3. Trufas de Coco sin Horno</h3>
+                            <p class="text-gray-600 mb-4 text-sm">
+                                Una bolita deliciosa que no requiere cocción. Hechas con leche condensada y coco rallado. ¡Listas en 15 minutos y directas al refrigerador!
+                            </p>
+                            <!-- VIDEO DE YOUTUBE: TjSaE3VL3Yo -->
+                            <div class="w-full aspect-video rounded-lg overflow-hidden mb-4 bg-gray-100 border border-gray-300">
+                                <iframe width="100%" height="100%" src="https://www.youtube.com/embed/TjSaE3VL3Yo" title="Video de Receta - Trufas de Coco" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+                            <a href="#" class="inline-block px-4 py-2 bg-violet-600 text-white font-semibold rounded-full hover:bg-violet-800 transition duration-300">Ver Detalles</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Receta 4: Vasitos de Yogur y Frutas (Parfait) (Pastel Rosa) -->
+                    <div class="bg-white recipe-card rounded-xl overflow-hidden shadow-2xl">
+                        <!-- Espacio de ingredientes clave (Fondo Rosa Chicle - Pink-200) -->
+                        <div class="w-full h-48 bg-pink-200 flex flex-col items-center justify-center p-6">
+                            <p class="text-lg font-bold text-violet-700 mb-3 uppercase tracking-wider">Ingredientes Clave</p>
+                            <ul class="text-violet-700 text-lg font-semibold list-disc list-inside px-6 text-left w-full">
+                                <li>Yogur natural o griego</li>
+                                <li>Granola</li>
+                                <li>Frutas frescas (fresas, arándanos)</li>
+                            </ul>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-violet-700 mb-3">4. Parfait de Yogur y Frutas</h3>
+                            <p class="text-gray-600 mb-4 text-sm">
+                                El postre más saludable y refrescante. Capas de yogur, granola y tus frutas favoritas. Perfecto para el desayuno o una merienda ligera.
+                            </p>
+                            <!-- VIDEO DE YOUTUBE: eHwozu2eyLc -->
+                            <div class="w-full aspect-video rounded-lg overflow-hidden mb-4 bg-gray-100 border border-gray-300">
+                                <iframe width="100%" height="100%" src="https://www.youtube.com/embed/eHwozu2eyLc" title="Video de Receta - Parfait de Yogur" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+                            <a href="#" class="inline-block px-4 py-2 bg-violet-600 text-white font-semibold rounded-full hover:bg-violet-800 transition duration-300">Ver Detalles</a>
+                        </div>
+                    </div>
+
+                    <!-- Receta 5: Tiramisú sin Huevo (Versión Rápida) (Pastel Azul) -->
+                    <div class="bg-white recipe-card rounded-xl overflow-hidden shadow-2xl">
+                        <!-- Espacio de ingredientes clave (Fondo Azul Cielo Suave - Cyan-100) -->
+                        <div class="w-full h-48 bg-cyan-100 flex flex-col items-center justify-center p-6">
+                            <p class="text-lg font-bold text-violet-700 mb-3 uppercase tracking-wider">Ingredientes Clave</p>
+                            <ul class="text-violet-900 text-lg font-semibold list-disc list-inside px-6 text-left w-full">
+                                <li class="text-violet-700">Queso Mascarpone</li>
+                                <li class="text-violet-700">Bizcochos de soletilla</li>
+                                <li class="text-violet-700">Café fuerte y cacao</li>
+                            </ul>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-violet-700 mb-3">5. Tiramisú Rápido</h3>
+                            <p class="text-gray-600 mb-4 text-sm">
+                                Un clásico italiano simplificado. Con queso mascarpone, café y bizcochos de soletilla. Un postre elegante y que no requiere horno.
+                            </p>
+                            <!-- VIDEO DE YOUTUBE: rNvflw9Obpw -->
+                            <div class="w-full aspect-video rounded-lg overflow-hidden mb-4 bg-gray-100 border border-gray-300">
+                                <iframe width="100%" height="100%" src="https://www.youtube.com/embed/rNvflw9Obpw" title="Video de Receta - Tiramisú Rápido" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+                            <a href="#" class="inline-block px-4 py-2 bg-violet-600 text-white font-semibold rounded-full hover:bg-violet-800 transition duration-300">Ver Detalles</a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- 3. Pie de Página (Footer) -->
+    <footer id="contacto" class="bg-violet-800 text-white mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:flex md:justify-between md:items-center">
+            <div class="text-center md:text-left mb-4 md:mb-0">
+                <p class="text-lg font-semibold">MASTER COOKIE</p>
+                <p class="text-sm text-violet-300">Endulzando tu vida, un postre a la vez.</p>
+            </div>
+            <div class="flex justify-center space-x-6">
+                <!-- Iconos de Redes Sociales (Placeholders) -->
+                <a href="#" class="text-violet-300 hover:text-pink-300 transition duration-300 text-xl" title="Facebook">
+                    <!-- Placeholder SVG Icon for Facebook -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 5.016 3.657 9.17 8.441 9.873V15.42H8.26V12h2.181V9.382c0-2.176 1.309-3.375 3.32-3.375 0.948 0 1.762 0.07 1.996 0.101v2.306h-1.365c-1.077 0-1.285 0.513-1.285 1.266V12h2.555l-0.407 3.42h-2.148v6.453C18.343 21.17 22 17.016 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                </a>
+                <a href="#" class="text-violet-300 hover:text-pink-300 transition duration-300 text-xl" title="Instagram">
+                    <!-- Placeholder SVG Icon for Instagram -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07c1.472.068 2.37.348 3.18.665 0.81.317 1.458.75 2.067 1.36.61.609 1.043 1.257 1.36 2.067.317.81.597 1.708.665 3.18.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.068 1.472-.348 2.37-.665 3.18-.317.81-.75 1.458-1.36 2.067-.609.61-1.257 1.043-2.067 1.36-.81.317-1.708.597-3.18.665-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.472-.068-2.37-.348-3.18-.665-.81-.317-1.458-.75-2.067-1.36-.61-.609-1.043-1.257-1.36-2.067-.317-.81-.597-1.708-.665-3.18-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.068-1.472.348-2.37.665-3.18.317-.81.75-1.458 1.36-2.067.609-.61 1.257-1.043 2.067-1.36.81-.317 1.708-.597 3.18-.665 1.266-.058 1.646-.07 4.85-.07zm0-2.163c-3.266 0-3.655.013-4.947.072-1.637.076-2.735.358-3.705.747-1.01.405-1.84.97-2.656 1.785-.815.815-1.38 1.645-1.785 2.656-.389.97-.671 2.068-.747 3.705-.059 1.292-.072 1.681-.072 4.947s.013 3.655.072 4.947c.076 1.637.358 2.735.747 3.705.405 1.01.97 1.84 1.785 2.656.815.815 1.645 1.38 2.656 1.785.97.389 2.068.671 3.705.747 1.292.059 1.681.072 4.947.072s3.655-.013 4.947-.072c1.637-.076 2.735-.358 3.705-.747 1.01-.405 1.84-.97 2.656-1.785.815-.815 1.645-1.38 2.656-1.785-.97-.389-2.068-.671-3.705-.747-1.292-.059-1.681-.072-4.947-.072zM12 7.712c-2.368 0-4.288 1.92-4.288 4.288s1.92 4.288 4.288 4.288 4.288-1.92 4.288-4.288-1.92-4.288-4.288-4.288zm0 7.03c-1.503 0-2.742-1.239-2.742-2.742s1.239-2.742 2.742-2.742 2.742 1.239 2.742 2.742-1.239 2.742-2.742 2.742zm5.725-7.854c-.596 0-1.082.486-1.082 1.082s.486 1.082 1.082 1.082 1.082-.486 1.082-1.082-.486-1.082-1.082-1.082z"/></svg>
+                </a>
+            </div>
+        </div>
+        <div class="border-t border-violet-700 py-3">
+            <p class="text-center text-sm text-violet-400">© 2024 MASTER COOKIE. Todos los derechos reservados. | Hecho con amor y mucho azúcar.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
